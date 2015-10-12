@@ -1,5 +1,5 @@
 # Coding Standard
-* Autor: [T.Meerstetter](https://github.com/ST3tter)
+* Author: [T.Meerstetter](https://github.com/ST3tter)
 
 To ensure a common coding style in the software some rules are defined.
 
