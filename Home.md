@@ -1,5 +1,6 @@
 # Coding Standard
 Autor: T.Meerstetter
+
 To ensure a common coding style in the software some rules are defined.
 
 _**! This Guidelines are still under construction !**_
